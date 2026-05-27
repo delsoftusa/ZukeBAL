@@ -1,0 +1,5 @@
+D:\Think Projects\TLBAL\TLBAL\bin\Debug\TLBAL.dll
+D:\Think Projects\TLBAL\TLBAL\obj\Debug\TLBAL.csproj.CoreCompileInputs.cache
+D:\Think Projects\TLBAL\TLBAL\obj\Debug\TLBAL.dll
+D:\Think Projects\TLBAL\TLBAL\obj\Debug\TLBAL.pdb
+D:\Think Projects\TLBAL\TLBAL\bin\Debug\TLBAL.pdb

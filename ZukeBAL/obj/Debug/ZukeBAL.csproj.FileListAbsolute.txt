@@ -1,0 +1,11 @@
+D:\Think Projects\ZukeBAL\ZukeBAL\bin\Debug\ZukeBAL.dll
+D:\Think Projects\ZukeBAL\ZukeBAL\bin\Debug\ZukeBAL.pdb
+D:\Think Projects\ZukeBAL\ZukeBAL\obj\Debug\ZukeBAL.csproj.CoreCompileInputs.cache
+D:\Think Projects\ZukeBAL\ZukeBAL\obj\Debug\ZukeBAL.dll
+D:\Think Projects\ZukeBAL\ZukeBAL\obj\Debug\ZukeBAL.pdb
+D:\Projects\ZukeBAL\ZukeBAL\bin\Debug\ZukeBAL.dll
+D:\Projects\ZukeBAL\ZukeBAL\bin\Debug\ZukeBAL.pdb
+D:\Projects\ZukeBAL\ZukeBAL\obj\Debug\ZukeBAL.csproj.CoreCompileInputs.cache
+D:\Projects\ZukeBAL\ZukeBAL\obj\Debug\ZukeBAL.dll
+D:\Projects\ZukeBAL\ZukeBAL\obj\Debug\ZukeBAL.pdb
+D:\Projects\ZukeBAL\ZukeBAL\obj\Debug\ZukeBAL.csprojAssemblyReference.cache
